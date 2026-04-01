@@ -17,7 +17,7 @@
 <body>
 
   <!-- Skip to main -->
-  <a href="#main" class="skip-link">Ga naar inhoud</a>
+  <a href="#main" class="skip-link" data-translate="skip-link">Ga naar inhoud</a>
 
   <!-- ============ TOP BAR ============ -->
   <div class="top-bar">
@@ -33,8 +33,8 @@
         </a>
       </div>
       <div class="top-bar__right">
-        <a href="https://www.easynuts.nl/" target="_blank" rel="noopener noreferrer" class="top-bar__energy">Regel energie direct</a>
-        <a href="inschrijven.html" style="color:rgba(255,255,255,0.85);font-weight:500;">Inschrijven</a>
+        <a href="https://www.easynuts.nl/" target="_blank" rel="noopener noreferrer" class="top-bar__energy" data-translate="energy-link">Regel energie direct</a>
+        <a href="inschrijven.html" style="color:rgba(255,255,255,0.85);font-weight:500;" data-translate="inschrijven">Inschrijven</a>
         <div class="lang-switcher">
           <button class="lang-switcher__btn active" data-lang="nl">NL</button>
           <button class="lang-switcher__btn" data-lang="en">EN</button>
@@ -109,9 +109,9 @@
       </div>
       <div class="hero__overlay"></div>
       <div class="hero__content">
-        <span class="hero__label">Ons Aanbod</span>
-        <h1 class="hero__title">Een Thuis Vinden in Haarlem</h1>
-        <p class="hero__subtitle">Of je nu op zoek bent naar een comfortabele huurwoning of een koopwoning overweegt, wij hebben de perfecte oplossing voor jou.</p>
+        <span class="hero__label" data-translate="aanbod-hero-label">Ons Aanbod</span>
+        <h1 class="hero__title" data-translate="aanbod-hero-title">Een Thuis Vinden in Haarlem</h1>
+        <p class="hero__subtitle" data-translate="aanbod-hero-subtitle">Of je nu op zoek bent naar een comfortabele huurwoning of een koopwoning overweegt, wij hebben de perfecte oplossing voor jou.</p>
       </div>
     </section>
 
@@ -119,14 +119,14 @@
     <div class="filter-bar">
       <div class="container">
         <select id="filter-type" class="form-select" aria-label="Filter op soort">
-          <option value="">Soort</option>
-          <option value="huurwoning">Huurwoning</option>
-          <option value="koopwoning">Koopwoning</option>
-          <option value="kamer">Kamer</option>
-          <option value="bedrijfsruimte">Bedrijfsruimte</option>
+          <option value="" data-translate="aanbod-filter-type">Soort</option>
+          <option value="huurwoning" data-translate="aanbod-filter-rental">Huurwoning</option>
+          <option value="koopwoning" data-translate="aanbod-filter-buy">Koopwoning</option>
+          <option value="kamer" data-translate="aanbod-filter-room">Kamer</option>
+          <option value="bedrijfsruimte" data-translate="aanbod-filter-commercial">Bedrijfsruimte</option>
         </select>
         <select id="filter-price" class="form-select" aria-label="Filter op prijs">
-          <option value="">Prijs</option>
+          <option value="" data-translate="aanbod-filter-price">Prijs</option>
           <option value="0-1000">Tot &euro;1.000</option>
           <option value="1000-1500">&euro;1.000 - &euro;1.500</option>
           <option value="1500-2000">&euro;1.500 - &euro;2.000</option>
@@ -144,7 +144,7 @@
           <a href="woningen/ruime-kamer.html" class="property-card fade-in" data-type="kamer" data-price="600">
             <div class="property-card__image">
               <img src="images/properties/ruime-kamer/01.jpg" alt="Ruime kamer in Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;600<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -159,7 +159,7 @@
           <a href="woningen/schoterstraat.html" class="property-card fade-in" data-type="huurwoning" data-price="2500">
             <div class="property-card__image">
               <img src="images/properties/schoterstraat/01.jpg" alt="Franshalsbuurt, Schoterstraat Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;2.500<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -175,7 +175,7 @@
           <a href="woningen/5kamer-appartement.html" class="property-card fade-in" data-type="huurwoning" data-price="2200">
             <div class="property-card__image">
               <img src="images/properties/5kamer-appartement/01.jpg" alt="Ruime 5 kamer appartement Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;2.200<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -192,7 +192,7 @@
           <a href="woningen/etage-terras.html" class="property-card fade-in" data-type="huurwoning" data-price="1500">
             <div class="property-card__image">
               <img src="images/properties/etage-terras/01.jpeg" alt="Twee kamer etage met terras" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.500<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -208,7 +208,7 @@
           <a href="woningen/winkelpand.html" class="property-card fade-in" data-type="bedrijfsruimte" data-price="1400">
             <div class="property-card__image">
               <img src="images/properties/winkelpand/01.jpg" alt="Winkelpand te huur Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.400<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -224,7 +224,7 @@
           <a href="woningen/studio-bovenwoning.html" class="property-card fade-in" data-type="huurwoning" data-price="1000">
             <div class="property-card__image">
               <img src="images/properties/studio-bovenwoning/01.jpg" alt="Studio benedenwoning Haarlem-Noord" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.000<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -239,7 +239,7 @@
           <a href="woningen/studio-bovenwoning.html" class="property-card fade-in" data-type="huurwoning" data-price="850">
             <div class="property-card__image">
               <img src="images/properties/studio-bovenwoning/01.jpg" alt="Studio bovenwoning Haarlem-Noord" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;850<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -255,7 +255,7 @@
           <a href="woningen/hartje-haarlem.html" class="property-card fade-in" data-type="huurwoning" data-price="1650">
             <div class="property-card__image">
               <img src="images/properties/hartje-haarlem/01.jpg" alt="Hartje Haarlem, 2-kamer appartement" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.650<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -271,7 +271,7 @@
           <a href="woningen/zandvoort.html" class="property-card fade-in" data-type="huurwoning" data-price="1500">
             <div class="property-card__image">
               <img src="images/properties/zandvoort/01.jpeg" alt="Hartje Zandvoort, 4-kamer etage" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.500<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -287,7 +287,7 @@
           <a href="woningen/herenstraat.html" class="property-card fade-in" data-type="huurwoning" data-price="1850">
             <div class="property-card__image">
               <img src="images/properties/herenstraat/01.png" alt="Lange Herenstraat, 3-kamer (96m2)" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;1.850<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -303,7 +303,7 @@
           <a href="woningen/franshalsbuurt-studio.html" class="property-card fade-in" data-type="kamer" data-price="650">
             <div class="property-card__image">
               <img src="images/properties/franshalsbuurt-studio/01.png" alt="Franshalsbuurt studio" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;650<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -318,7 +318,7 @@
           <a href="woningen/eengezinswoning-schalkwijk.html" class="property-card fade-in" data-type="huurwoning" data-price="2650">
             <div class="property-card__image">
               <img src="images/properties/eengezinswoning-schalkwijk/01.jpg" alt="4-kamer eengezinswoning" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;2.650<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -335,7 +335,7 @@
           <a href="woningen/eengezinswoning-assendelft.html" class="property-card fade-in" data-type="huurwoning" data-price="2200">
             <div class="property-card__image">
               <img src="images/properties/eengezinswoning-assendelft/01.jpg" alt="Eengezinswoning Assendelft" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;2.200<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -351,7 +351,7 @@
           <a href="woningen/eengezinswoning-haarlem.html" class="property-card fade-in" data-type="huurwoning" data-price="2300">
             <div class="property-card__image">
               <img src="images/properties/eengezinswoning-haarlem/01.jpg" alt="Eengezinswoning Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;2.300<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -367,7 +367,7 @@
           <a href="woningen/studio-haarlem.html" class="property-card fade-in" data-type="huurwoning" data-price="850">
             <div class="property-card__image">
               <img src="images/properties/studio-haarlem/01.jpg" alt="Studio Haarlem" width="697" height="465" loading="lazy">
-              <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+              <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
             </div>
             <div class="property-card__body">
               <div class="property-card__price">&euro;850<span style="font-family:var(--font-body);font-size:0.875rem;color:var(--color-text-muted);font-weight:400;">/mnd</span></div>
@@ -387,8 +387,8 @@
     <section class="section section--cream">
       <div class="container">
         <div class="section-header fade-in">
-          <span class="label-text">Klantervaringen</span>
-          <h2>Wat Onze Klanten Zeggen</h2>
+          <span class="label-text" data-translate="aanbod-reviews-label">Klantervaringen</span>
+          <h2 data-translate="aanbod-reviews-title">Wat Onze Klanten Zeggen</h2>
         </div>
         <div class="grid grid--3">
 
@@ -418,9 +418,9 @@
     <section class="section section--navy text-center">
       <div class="container container--narrow">
         <div class="fade-in">
-          <h2 style="color:var(--color-white);margin-bottom:var(--spacing-sm);">Uw woning niet gevonden?</h2>
-          <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;margin-bottom:var(--spacing-md);">Schrijf u in en wij helpen u bij het vinden van uw ideale woning in Haarlem en omgeving.</p>
-          <a href="inschrijven.html" class="btn btn--white">Inschrijven</a>
+          <h2 style="color:var(--color-white);margin-bottom:var(--spacing-sm);" data-translate="aanbod-cta-title">Uw woning niet gevonden?</h2>
+          <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;margin-bottom:var(--spacing-md);" data-translate="aanbod-cta-text">Schrijf u in en wij helpen u bij het vinden van uw ideale woning in Haarlem en omgeving.</p>
+          <a href="inschrijven.html" class="btn btn--white" data-translate="inschrijven">Inschrijven</a>
         </div>
       </div>
     </section>
@@ -429,12 +429,12 @@
     <section class="section section--dark">
       <div class="container container--narrow">
         <div class="newsletter fade-in">
-          <span class="label-text" style="display:block;margin-bottom:var(--spacing-sm);">Interesse?</span>
-          <h2 style="color:var(--color-white);margin-bottom:var(--spacing-sm);">Blijf Op De Hoogte</h2>
-          <p style="color:rgba(255,255,255,0.7);">Schrijf je in en blijf op de hoogte van nieuwe woningen</p>
+          <span class="label-text" style="display:block;margin-bottom:var(--spacing-sm);" data-translate="newsletter-label">Interesse?</span>
+          <h2 style="color:var(--color-white);margin-bottom:var(--spacing-sm);" data-translate="newsletter-title">Blijf Op De Hoogte</h2>
+          <p style="color:rgba(255,255,255,0.7);" data-translate="aanbod-newsletter-text">Schrijf je in en blijf op de hoogte van nieuwe woningen</p>
           <form id="newsletter-form" class="newsletter__form">
             <input type="email" placeholder="Uw e-mailadres" required aria-label="E-mailadres">
-            <button type="submit">Verstuur</button>
+            <button type="submit" data-translate="newsletter-btn">Verstuur</button>
           </form>
         </div>
       </div>
@@ -454,7 +454,7 @@
               <img src="images/logo.webp" alt="Casa Haarlem" width="180" height="55">
             </a>
           </div>
-          <p>Casa Haarlem Makelaardij is uw toegewijde partner in de makelaardij. Sinds 2002 bieden wij deskundig advies voor huur, verhuur, koop en verkoop van woningen in Haarlem en omgeving.</p>
+          <p data-translate="footer-about">Casa Haarlem Makelaardij is uw toegewijde partner in de makelaardij. Sinds 2002 bieden wij deskundig advies voor huur, verhuur, koop en verkoop van woningen in Haarlem en omgeving.</p>
           <div class="footer__social">
             <a href="https://www.facebook.com/profile.php?id=100063591819240" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
@@ -467,31 +467,31 @@
 
         <!-- Column 2: Pages -->
         <div>
-          <h6>Pagina's</h6>
+          <h6 data-translate="footer-pages">Pagina's</h6>
           <div class="footer__links">
-            <a href="index.html">Home</a>
-            <a href="aanbod.html">Aanbod</a>
-            <a href="verhuren.html">Verhuren</a>
-            <a href="verkopen.html">Verkopen</a>
-            <a href="taxaties.html">Taxaties</a>
-            <a href="over-ons.html">Over Ons</a>
+            <a href="index.html" data-translate="home">Home</a>
+            <a href="aanbod.html" data-translate="aanbod">Aanbod</a>
+            <a href="verhuren.html" data-translate="verhuren">Verhuren</a>
+            <a href="verkopen.html" data-translate="verkopen">Verkopen</a>
+            <a href="taxaties.html" data-translate="taxaties">Taxaties</a>
+            <a href="over-ons.html" data-translate="over-ons">Over Ons</a>
           </div>
         </div>
 
         <!-- Column 3: Informatie -->
         <div>
-          <h6>Informatie</h6>
+          <h6 data-translate="footer-info">Informatie</h6>
           <div class="footer__links">
             <a href="contact.html">Contact</a>
-            <a href="privacybeleid.html">Privacybeleid</a>
-            <a href="inschrijven.html">Inschrijven</a>
-            <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer">Regel Energie Direct</a>
+            <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
+            <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
+            <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer" data-translate="energy-link">Regel Energie Direct</a>
           </div>
         </div>
 
         <!-- Column 4: Contact Info -->
         <div>
-          <h6>Contact</h6>
+          <h6 data-translate="footer-contact">Contact</h6>
           <div class="footer__contact-info">
             <p>Casa Haarlem Makelaardij Vastgoed</p>
             <p>Schoterweg 9, 2021 HZ Haarlem</p>
@@ -512,7 +512,7 @@
       <div class="footer__bottom">
         <p>&copy; 2026 Casa Haarlem Makelaardij Vastgoed. Alle rechten voorbehouden.</p>
         <div class="footer__bottom-links">
-          <a href="privacybeleid.html">Privacybeleid</a>
+          <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
           <a href="contact.html">Contact</a>
         </div>
       </div>
@@ -529,8 +529,8 @@
     <div class="container">
       <p>Wij gebruiken cookies om uw ervaring te verbeteren. Door verder te gaan op deze website, stemt u in met ons <a href="privacybeleid.html" style="color:var(--color-navy);text-decoration:underline;">privacybeleid</a>.</p>
       <div class="cookie-banner__buttons">
-        <button class="btn btn--primary btn--sm cookie-accept">Accepteren</button>
-        <button class="btn btn--outline btn--sm cookie-decline">Alleen noodzakelijk</button>
+        <button class="btn btn--primary btn--sm cookie-accept" data-translate="cookie-accept">Accepteren</button>
+        <button class="btn btn--outline btn--sm cookie-decline" data-translate="cookie-decline">Alleen noodzakelijk</button>
       </div>
     </div>
   </div>

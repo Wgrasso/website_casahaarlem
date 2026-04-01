@@ -13,7 +13,7 @@
 <body>
 
   <!-- Skip to main -->
-  <a href="#main" class="skip-link">Ga naar inhoud</a>
+  <a href="#main" class="skip-link" data-translate="skip-link">Ga naar inhoud</a>
 
   <!-- Top Bar -->
   <div class="top-bar">
@@ -29,8 +29,8 @@
         </a>
       </div>
       <div class="top-bar__right">
-        <a href="https://www.easynuts.nl" target="_blank" class="top-bar__energy">Regel energie direct</a>
-        <a href="inschrijven.html">Inschrijven</a>
+        <a href="https://www.easynuts.nl" target="_blank" class="top-bar__energy" data-translate="energy-link">Regel energie direct</a>
+        <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
         <div class="lang-switcher">
           <button class="lang-switcher__btn active" data-lang="nl">NL</button>
           <button class="lang-switcher__btn" data-lang="en">EN</button>
@@ -100,8 +100,8 @@
     </div>
     <div class="page-banner__overlay"></div>
     <div class="page-banner__content">
-      <span class="label-text">Contact</span>
-      <h1>Neem Eenvoudig Contact Op</h1>
+      <span class="label-text" data-translate="contact-banner-label">Contact</span>
+      <h1 data-translate="contact-banner-title">Neem Eenvoudig Contact Op</h1>
     </div>
   </section>
 
@@ -113,43 +113,43 @@
 
           <!-- Left: Contact Form -->
           <div class="split__content" style="padding: 0;">
-            <h2 class="mb-md">Stuur Ons Een Bericht</h2>
-            <p class="mb-lg">Heeft u een vraag of wilt u meer informatie? Vul het formulier in en wij nemen zo spoedig mogelijk contact met u op.</p>
+            <h2 class="mb-md" data-translate="contact-form-title">Stuur Ons Een Bericht</h2>
+            <p class="mb-lg" data-translate="contact-form-intro">Heeft u een vraag of wilt u meer informatie? Vul het formulier in en wij nemen zo spoedig mogelijk contact met u op.</p>
 
             <form id="contact-form" action="#" method="POST">
               <div class="form-group">
-                <label for="name" class="form-label">Naam</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="Uw volledige naam" required>
+                <label for="name" class="form-label" data-translate="contact-label-name">Naam</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Uw volledige naam" data-translate-placeholder="contact-placeholder-name" required>
               </div>
 
               <div class="form-group">
-                <label for="email" class="form-label">E-mailadres</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="uw@email.nl" required>
+                <label for="email" class="form-label" data-translate="contact-label-email">E-mailadres</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="uw@email.nl" data-translate-placeholder="contact-placeholder-email" required>
               </div>
 
               <div class="form-group">
-                <label for="phone" class="form-label">Telefoonnummer</label>
-                <input type="tel" id="phone" name="phone" class="form-input" placeholder="Uw telefoonnummer">
+                <label for="phone" class="form-label" data-translate="contact-label-phone">Telefoonnummer</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="Uw telefoonnummer" data-translate-placeholder="contact-placeholder-phone">
               </div>
 
               <div class="form-group">
-                <label for="subject" class="form-label">Onderwerp</label>
-                <input type="text" id="subject" name="subject" class="form-input" placeholder="Onderwerp van uw bericht">
+                <label for="subject" class="form-label" data-translate="contact-label-subject">Onderwerp</label>
+                <input type="text" id="subject" name="subject" class="form-input" placeholder="Onderwerp van uw bericht" data-translate-placeholder="contact-placeholder-subject">
               </div>
 
               <div class="form-group">
-                <label for="message" class="form-label">Bericht</label>
-                <textarea id="message" name="message" class="form-textarea" placeholder="Uw bericht..." required></textarea>
+                <label for="message" class="form-label" data-translate="contact-label-message">Bericht</label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="Uw bericht..." data-translate-placeholder="contact-placeholder-message" required></textarea>
               </div>
 
               <div class="form-group">
                 <label class="form-checkbox">
                   <input type="checkbox" name="privacy" required>
-                  <span>Ik ga akkoord met het <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a> en geef toestemming voor het verwerken van mijn gegevens.</span>
+                  <span data-translate-html="contact-privacy">Ik ga akkoord met het <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a> en geef toestemming voor het verwerken van mijn gegevens.</span>
                 </label>
               </div>
 
-              <button type="submit" class="btn btn--primary">Verstuur Bericht</button>
+              <button type="submit" class="btn btn--primary" data-translate="contact-submit">Verstuur Bericht</button>
             </form>
           </div>
 
@@ -161,7 +161,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </div>
                 <div>
-                  <h6>Adres</h6>
+                  <h6 data-translate="address-label">Adres</h6>
                   <p>Schoterweg 9, 2021 HZ Haarlem</p>
                 </div>
               </div>
@@ -171,7 +171,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </div>
                 <div>
-                  <h6>Telefoon</h6>
+                  <h6 data-translate="phone-label">Telefoon</h6>
                   <p><a href="tel:0235331724">023-5331724</a></p>
                 </div>
               </div>
@@ -181,7 +181,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </div>
                 <div>
-                  <h6>Mobiel</h6>
+                  <h6 data-translate="contact-info-mobile">Mobiel</h6>
                   <p><a href="tel:0620461481">06-20461481</a></p>
                 </div>
               </div>
@@ -191,7 +191,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 </div>
                 <div>
-                  <h6>E-mail</h6>
+                  <h6 data-translate="email-label">E-mail</h6>
                   <p><a href="mailto:info@casahaarlem.nl">info@casahaarlem.nl</a></p>
                 </div>
               </div>
@@ -201,7 +201,7 @@
                   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .612.616l4.524-1.478A11.956 11.956 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 0 1-5.39-1.583l-.386-.232-2.685.877.892-2.637-.255-.4A9.935 9.935 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
                 </div>
                 <div>
-                  <h6>WhatsApp</h6>
+                  <h6 data-translate="contact-info-whatsapp">WhatsApp</h6>
                   <p><a href="https://wa.me/31620461481">06-20461481</a></p>
                 </div>
               </div>
@@ -211,7 +211,7 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
                 </div>
                 <div>
-                  <h6>KvK-nummer</h6>
+                  <h6 data-translate="contact-info-kvk">KvK-nummer</h6>
                   <p>96950838</p>
                 </div>
               </div>
@@ -221,42 +221,42 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
                 </div>
                 <div>
-                  <h6>BTW-nr</h6>
+                  <h6 data-translate="contact-info-btw">BTW-nr</h6>
                   <p>NL002076852B14</p>
                 </div>
               </div>
             </div>
 
             <!-- Opening Hours -->
-            <h4 class="mb-md">Openingstijden</h4>
+            <h4 class="mb-md" data-translate="footer-hours-label">Openingstijden</h4>
             <div class="opening-hours">
               <div class="opening-hours__row">
-                <span class="opening-hours__day">Ma</span>
+                <span class="opening-hours__day" data-translate="day-mon">Ma</span>
                 <span class="opening-hours__time">12:00 - 17:00</span>
               </div>
               <div class="opening-hours__row">
-                <span class="opening-hours__day">Di</span>
+                <span class="opening-hours__day" data-translate="day-tue">Di</span>
                 <span class="opening-hours__time">10:00 - 17:00</span>
               </div>
               <div class="opening-hours__row">
-                <span class="opening-hours__day">Wo</span>
+                <span class="opening-hours__day" data-translate="day-wed">Wo</span>
                 <span class="opening-hours__time">10:00 - 17:00</span>
               </div>
               <div class="opening-hours__row">
-                <span class="opening-hours__day">Do</span>
+                <span class="opening-hours__day" data-translate="day-thu">Do</span>
                 <span class="opening-hours__time">10:00 - 17:00</span>
               </div>
               <div class="opening-hours__row">
-                <span class="opening-hours__day">Vr</span>
+                <span class="opening-hours__day" data-translate="day-fri">Vr</span>
                 <span class="opening-hours__time">10:00 - 17:00</span>
               </div>
               <div class="opening-hours__row opening-hours__row--closed">
-                <span class="opening-hours__day">Za</span>
-                <span class="opening-hours__time">Gesloten</span>
+                <span class="opening-hours__day" data-translate="day-sat">Za</span>
+                <span class="opening-hours__time" data-translate="footer-closed">Gesloten</span>
               </div>
               <div class="opening-hours__row opening-hours__row--closed">
-                <span class="opening-hours__day">Zo</span>
-                <span class="opening-hours__time">Gesloten</span>
+                <span class="opening-hours__day" data-translate="day-sun">Zo</span>
+                <span class="opening-hours__time" data-translate="footer-closed">Gesloten</span>
               </div>
             </div>
           </div>
@@ -269,12 +269,12 @@
     <section class="section section--navy">
       <div class="container">
         <div class="newsletter">
-          <span class="label-text" style="color: var(--color-gold-light); display: block; margin-bottom: var(--spacing-sm);">Interesse?</span>
-          <h2 style="color: var(--color-white);">Blijf Op De Hoogte</h2>
-          <p>Schrijf je in en ontvang als eerste updates over nieuwe woningen in ons aanbod.</p>
+          <span class="label-text" style="color: var(--color-gold-light); display: block; margin-bottom: var(--spacing-sm);" data-translate="newsletter-label">Interesse?</span>
+          <h2 style="color: var(--color-white);" data-translate="contact-newsletter-title">Blijf Op De Hoogte</h2>
+          <p data-translate="contact-newsletter-text">Schrijf je in en ontvang als eerste updates over nieuwe woningen in ons aanbod.</p>
           <form class="newsletter__form" action="#" method="POST">
-            <input type="email" placeholder="Uw e-mailadres" required>
-            <button type="submit">Verstuur</button>
+            <input type="email" placeholder="Uw e-mailadres" data-translate-placeholder="contact-placeholder-email" required>
+            <button type="submit" data-translate="contact-newsletter-btn">Verstuur</button>
           </form>
         </div>
       </div>
@@ -292,7 +292,7 @@
               <img src="images/logo.webp" alt="Casa Haarlem" style="filter: brightness(0) invert(1);">
             </a>
           </div>
-          <p>Casa Haarlem Makelaardij is uw professionele partner in vastgoed sinds 2002.</p>
+          <p data-translate="footer-about">Casa Haarlem Makelaardij is uw professionele partner in vastgoed sinds 2002.</p>
           <div class="footer__social">
             <a href="https://www.facebook.com/profile.php?id=100063591819240" target="_blank" rel="noopener" aria-label="Facebook">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -305,31 +305,31 @@
 
         <!-- Column 2: Pages -->
         <div>
-          <h6>Pagina's</h6>
+          <h6 data-translate="footer-pages">Pagina's</h6>
           <div class="footer__links">
-            <a href="index.html">Home</a>
-            <a href="aanbod.html">Aanbod</a>
-            <a href="verhuren.html">Verhuren</a>
-            <a href="verkopen.html">Verkopen</a>
-            <a href="taxaties.html">Taxaties</a>
-            <a href="over-ons.html">Over Ons</a>
+            <a href="index.html" data-translate="home">Home</a>
+            <a href="aanbod.html" data-translate="aanbod">Aanbod</a>
+            <a href="verhuren.html" data-translate="verhuren">Verhuren</a>
+            <a href="verkopen.html" data-translate="verkopen">Verkopen</a>
+            <a href="taxaties.html" data-translate="taxaties">Taxaties</a>
+            <a href="over-ons.html" data-translate="over-ons">Over Ons</a>
           </div>
         </div>
 
         <!-- Column 3: Information -->
         <div>
-          <h6>Informatie</h6>
+          <h6 data-translate="footer-info">Informatie</h6>
           <div class="footer__links">
             <a href="contact.html">Contact</a>
-            <a href="inschrijven.html">Inschrijven</a>
+            <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
             <a href="privacybeleid.html">Privacybeleid</a>
-            <a href="https://www.easynuts.nl" target="_blank" rel="noopener">Regel Energie Direct</a>
+            <a href="https://www.easynuts.nl" target="_blank" rel="noopener" data-translate="energy-link">Regel Energie Direct</a>
           </div>
         </div>
 
         <!-- Column 4: Contact -->
         <div>
-          <h6>Contact</h6>
+          <h6 data-translate="footer-contact">Contact</h6>
           <div class="footer__contact-info">
             <p>Schoterweg 9, 2021 HZ Haarlem</p>
             <p><a href="tel:0235331724">023-5331724</a></p>
@@ -344,7 +344,7 @@
       <div class="footer__bottom">
         <p>&copy; 2026 Casa Haarlem Makelaardij. Alle rechten voorbehouden.</p>
         <div class="footer__bottom-links">
-          <a href="privacybeleid.html">Privacybeleid</a>
+          <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
         </div>
       </div>
     </div>
@@ -358,10 +358,10 @@
   <!-- Cookie Banner -->
   <div class="cookie-banner">
     <div class="container">
-      <p>Wij gebruiken cookies om uw ervaring op onze website te verbeteren. Door verder te gaan, gaat u akkoord met ons <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">cookiebeleid</a>.</p>
+      <p><span data-translate="cookie-text">Wij gebruiken cookies om uw ervaring op onze website te verbeteren. Door verder te gaan, gaat u akkoord met ons</span> <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;" data-translate="cookie-link">cookiebeleid</a>.</p>
       <div class="cookie-banner__buttons">
-        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline">Weigeren</button>
-        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept">Accepteren</button>
+        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline" data-translate="cookie-decline">Weigeren</button>
+        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept" data-translate="cookie-accept">Accepteren</button>
       </div>
     </div>
   </div>

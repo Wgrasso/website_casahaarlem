@@ -47,8 +47,8 @@
         </a>
       </div>
       <div class="top-bar__right">
-        <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer" class="top-bar__energy">Regel energie direct</a>
-        <a href="inschrijven.html">Inschrijven</a>
+        <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer" class="top-bar__energy" data-translate="energy-link">Regel energie direct</a>
+        <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
         <div class="lang-switcher">
           <button class="lang-switcher__btn active" data-lang="nl">NL</button>
           <button class="lang-switcher__btn" data-lang="en">EN</button>
@@ -90,17 +90,19 @@
   <!-- =============================================
        3. HERO SECTION
        ============================================= -->
-  <section class="hero">
-    <div class="hero__background">
+  <section class="hero hero--home">
+    <div class="hero__bg">
       <img src="images/hero-home.webp" alt="Luxe woning in Haarlem" loading="eager">
     </div>
     <div class="hero__overlay"></div>
     <div class="hero__content container">
-      <h1 class="hero__title fade-in" data-translate="hero-title">Op zoek naar uw droomwoning?</h1>
-      <p class="hero__subtitle fade-in" data-translate="hero-subtitle">Casa Haarlem is uw professionele makelaarskantoor in Haarlem en omgeving. Wij begeleiden u bij het kopen, verkopen, huren en verhuren van woningen.</p>
-      <div class="hero__buttons fade-in">
-        <a href="aanbod.html" class="btn btn--white" data-translate="btn-aanbod">Bekijk Aanbod</a>
-        <a href="contact.html" class="btn btn--white-outline" data-translate="btn-contact">Neem Contact Op</a>
+      <div class="hero__panel fade-in">
+        <h1 class="hero__title" data-translate="hero-title">Op zoek naar uw droomwoning?</h1>
+        <p class="hero__subtitle" data-translate="hero-subtitle">Casa Haarlem is uw professionele makelaarskantoor in Haarlem en omgeving. Wij begeleiden u bij het kopen, verkopen, huren en verhuren van woningen.</p>
+        <div class="hero__buttons">
+          <a href="aanbod.html" class="btn btn--white" data-translate="btn-aanbod">Bekijk Aanbod</a>
+          <a href="contact.html" class="btn btn--white-outline" data-translate="btn-contact">Neem Contact Op</a>
+        </div>
       </div>
     </div>
   </section>
@@ -115,10 +117,10 @@
           <img src="images/intro-home.webp" alt="Interieur van een prachtige woning" loading="lazy">
         </div>
         <div class="split__content fade-in">
-          <span class="label-text">Welkom bij Casa Haarlem</span>
-          <h2>Een goed begin is het halve werk</h2>
-          <p class="lead-text">Het zoeken naar uw droomwoning is een bijzondere ervaring. Bij Casa Haarlem begrijpen wij dat als geen ander. Met jarenlange ervaring in de Haarlemse woningmarkt staan wij u graag bij.</p>
-          <p>Of u nu op zoek bent naar een huurwoning, een koopwoning wilt verkopen, of uw vastgoed wilt laten taxeren - wij bieden persoonlijke begeleiding op maat. Ons team staat klaar om u te helpen bij elke stap van het proces.</p>
+          <span class="label-text" data-translate="welcome-label">Welkom bij Casa Haarlem</span>
+          <h2 data-translate="intro-title">Een goed begin is het halve werk</h2>
+          <p class="lead-text" data-translate="intro-lead">Het zoeken naar uw droomwoning is een bijzondere ervaring. Bij Casa Haarlem begrijpen wij dat als geen ander. Met jarenlange ervaring in de Haarlemse woningmarkt staan wij u graag bij.</p>
+          <p data-translate="intro-text">Of u nu op zoek bent naar een huurwoning, een koopwoning wilt verkopen, of uw vastgoed wilt laten taxeren - wij bieden persoonlijke begeleiding op maat. Ons team staat klaar om u te helpen bij elke stap van het proces.</p>
           <a href="over-ons.html" class="btn btn--primary" data-translate="read-more">Lees Meer</a>
         </div>
       </div>
@@ -131,8 +133,8 @@
   <section class="section section--cream">
     <div class="container">
       <div class="text-center fade-in" style="margin-bottom: var(--spacing-lg);">
-        <span class="label-text">Onze Diensten</span>
-        <h2>Wat kunnen wij voor u betekenen?</h2>
+        <span class="label-text" data-translate="services-label">Onze Diensten</span>
+        <h2 data-translate="services-title">Wat kunnen wij voor u betekenen?</h2>
       </div>
       <div class="grid grid--4">
         <!-- Verhuren -->
@@ -140,8 +142,8 @@
           <div class="service-card__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
           </div>
-          <h4 class="service-card__title">Verhuren</h4>
-          <p class="service-card__text">Wij zorgen voor de juiste huurder voor uw woning. Van screening tot contractbeheer, alles wordt professioneel afgehandeld.</p>
+          <h4 class="service-card__title" data-translate="home-service-rent-title">Verhuren</h4>
+          <p class="service-card__text" data-translate="home-service-rent-text">Wij zorgen voor de juiste huurder voor uw woning. Van screening tot contractbeheer, alles wordt professioneel afgehandeld.</p>
           <a href="verhuren.html" class="btn btn--outline" data-translate="read-more">Lees Meer</a>
         </div>
         <!-- Verkopen -->
@@ -149,8 +151,8 @@
           <div class="service-card__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
-          <h4 class="service-card__title">Verkopen</h4>
-          <p class="service-card__text">Uw woning in de beste handen. Wij begeleiden het verkoopproces van waardebepaling tot sleuteloverdracht.</p>
+          <h4 class="service-card__title" data-translate="home-service-sell-title">Verkopen</h4>
+          <p class="service-card__text" data-translate="home-service-sell-text">Uw woning in de beste handen. Wij begeleiden het verkoopproces van waardebepaling tot sleuteloverdracht.</p>
           <a href="verkopen.html" class="btn btn--outline" data-translate="read-more">Lees Meer</a>
         </div>
         <!-- Taxaties -->
@@ -158,8 +160,8 @@
           <div class="service-card__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
           </div>
-          <h4 class="service-card__title">Taxaties</h4>
-          <p class="service-card__text">Een betrouwbare en onafhankelijke taxatie van uw woning. Gecertificeerd en erkend door alle geldverstrekkers.</p>
+          <h4 class="service-card__title" data-translate="home-service-valuation-title">Taxaties</h4>
+          <p class="service-card__text" data-translate="home-service-valuation-text">Een betrouwbare en onafhankelijke taxatie van uw woning. Gecertificeerd en erkend door alle geldverstrekkers.</p>
           <a href="taxaties.html" class="btn btn--outline" data-translate="read-more">Lees Meer</a>
         </div>
         <!-- Aanbod -->
@@ -167,8 +169,8 @@
           <div class="service-card__icon">
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           </div>
-          <h4 class="service-card__title">Aanbod</h4>
-          <p class="service-card__text">Bekijk ons actuele woningaanbod in Haarlem en omgeving. Van appartementen tot eengezinswoningen.</p>
+          <h4 class="service-card__title" data-translate="home-service-listings-title">Aanbod</h4>
+          <p class="service-card__text" data-translate="home-service-listings-text">Bekijk ons actuele woningaanbod in Haarlem en omgeving. Van appartementen tot eengezinswoningen.</p>
           <a href="aanbod.html" class="btn btn--outline" data-translate="read-more">Lees Meer</a>
         </div>
       </div>
@@ -181,15 +183,15 @@
   <section class="section section--large">
     <div class="container">
       <div class="text-center fade-in" style="margin-bottom: var(--spacing-lg);">
-        <span class="label-text">Woningaanbod</span>
-        <h2>Nieuw in ons aanbod</h2>
+        <span class="label-text" data-translate="featured-label">Woningaanbod</span>
+        <h2 data-translate="featured-title">Nieuw in ons aanbod</h2>
       </div>
       <div class="grid grid--3">
         <!-- Property 1 -->
         <a href="woningen/schoterstraat.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/schoterstraat/01.jpg" alt="Franshalsbuurt, Schoterstraat Haarlem" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;2.500/mnd</span>
@@ -201,7 +203,7 @@
         <a href="woningen/5kamer-appartement.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/5kamer-appartement/01.jpg" alt="Ruime 5 kamer appartement" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;2.200/mnd</span>
@@ -213,7 +215,7 @@
         <a href="woningen/hartje-haarlem.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/hartje-haarlem/01.jpg" alt="Hartje Haarlem, 2-kamer" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;1.650/mnd</span>
@@ -225,7 +227,7 @@
         <a href="woningen/etage-terras.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/etage-terras/01.jpeg" alt="Twee kamer etage met terras" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;1.500/mnd</span>
@@ -237,7 +239,7 @@
         <a href="woningen/herenstraat.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/herenstraat/01.png" alt="Lange Herenstraat, 3-kamer (96m2)" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;1.850/mnd</span>
@@ -249,7 +251,7 @@
         <a href="woningen/eengezinswoning-schalkwijk.html" class="property-card fade-in">
           <div class="property-card__image">
             <img src="images/properties/eengezinswoning-schalkwijk/01.jpg" alt="4-kamer eengezinswoning" loading="lazy">
-            <span class="property-card__badge property-card__badge--rented">Verhuurd</span>
+            <span class="property-card__badge property-card__badge--rented" data-translate="verhuurd">Verhuurd</span>
           </div>
           <div class="property-card__body">
             <span class="property-card__price">&euro;2.650/mnd</span>
@@ -271,20 +273,20 @@
     <div class="container">
       <div class="grid grid--4 text-center">
         <div class="trust-bar__item fade-in">
-          <span class="trust-bar__value">Sinds 2002</span>
-          <span class="trust-bar__label">Ervaring</span>
+          <span class="trust-bar__value" data-translate="trust-since">Sinds 2002</span>
+          <span class="trust-bar__label" data-translate="trust-experience">Ervaring</span>
         </div>
         <div class="trust-bar__item fade-in">
           <span class="trust-bar__value">200+</span>
-          <span class="trust-bar__label">Tevreden Klanten</span>
+          <span class="trust-bar__label" data-translate="trust-clients">Tevreden Klanten</span>
         </div>
         <div class="trust-bar__item fade-in">
-          <span class="trust-bar__value">Haarlem</span>
-          <span class="trust-bar__label">en Omgeving</span>
+          <span class="trust-bar__value" data-translate="trust-region-title">Haarlem</span>
+          <span class="trust-bar__label" data-translate="trust-region-subtitle">en Omgeving</span>
         </div>
         <div class="trust-bar__item fade-in">
           <span class="trust-bar__value">5/5</span>
-          <span class="trust-bar__label">Klantwaardering</span>
+          <span class="trust-bar__label" data-translate="trust-rating">Klantwaardering</span>
         </div>
       </div>
     </div>
@@ -297,11 +299,11 @@
     <div class="container">
       <div class="split">
         <div class="split__content fade-in">
-          <h2>Huurwoning of koopwoning?</h2>
-          <p class="lead-text" style="color: rgba(255,255,255,0.8);">Of u nu een woning wilt verhuren of verkopen, wij staan voor u klaar met deskundig advies en persoonlijke begeleiding.</p>
+          <h2 data-translate="home-cta-title">Huurwoning of koopwoning?</h2>
+          <p class="lead-text" style="color: rgba(255,255,255,0.8);" data-translate="home-cta-text">Of u nu een woning wilt verhuren of verkopen, wij staan voor u klaar met deskundig advies en persoonlijke begeleiding.</p>
           <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap;">
-            <a href="verhuren.html" class="btn btn--white">Verhuren</a>
-            <a href="verkopen.html" class="btn btn--white-outline">Verkopen</a>
+            <a href="verhuren.html" class="btn btn--white" data-translate="verhuren">Verhuren</a>
+            <a href="verkopen.html" class="btn btn--white-outline" data-translate="verkopen">Verkopen</a>
           </div>
         </div>
         <div class="split__media fade-in">
@@ -317,8 +319,8 @@
   <section class="section section--large">
     <div class="container">
       <div class="text-center fade-in" style="margin-bottom: var(--spacing-lg);">
-        <span class="label-text">Ervaringen</span>
-        <h2>Wat onze klanten zeggen</h2>
+        <span class="label-text" data-translate="reviews-label">Ervaringen</span>
+        <h2 data-translate="reviews-title">Wat onze klanten zeggen</h2>
       </div>
       <div class="grid grid--3">
         <!-- Review 1 -->
@@ -363,12 +365,12 @@
        ============================================= -->
   <section class="section section--navy newsletter">
     <div class="container container--narrow text-center">
-      <h2 class="fade-in">Interesse?</h2>
-      <p class="lead-text fade-in" style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);">Schrijf je in en blijf op de hoogte van nieuwe woningen</p>
+      <h2 class="fade-in" data-translate="newsletter-label">Interesse?</h2>
+      <p class="lead-text fade-in" style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);" data-translate="newsletter-subtitle">Schrijf je in en blijf op de hoogte van nieuwe woningen</p>
       <form id="newsletter-form" class="newsletter__form fade-in">
         <div class="newsletter__input-group">
           <input type="email" placeholder="Uw e-mailadres" required aria-label="E-mailadres">
-          <button type="submit" class="btn btn--white">Inschrijven</button>
+          <button type="submit" class="btn btn--white" data-translate="newsletter-btn">Inschrijven</button>
         </div>
       </form>
     </div>
@@ -385,7 +387,7 @@
           <a href="index.html" class="footer__logo">
             <img src="images/logo.webp" alt="Casa Haarlem" style="filter: brightness(0) invert(1); height: 50px; width: auto;">
           </a>
-          <p>Casa Haarlem Makelaardij Vastgoed is uw betrouwbare partner in de Haarlemse woningmarkt. Met persoonlijke aandacht en jarenlange ervaring staan wij voor u klaar.</p>
+          <p data-translate="footer-about-home">Casa Haarlem Makelaardij Vastgoed is uw betrouwbare partner in de Haarlemse woningmarkt. Met persoonlijke aandacht en jarenlange ervaring staan wij voor u klaar.</p>
           <div class="footer__social">
             <a href="https://www.facebook.com/profile.php?id=100063591819240" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
@@ -397,29 +399,29 @@
         </div>
         <!-- Column 2: Pagina's -->
         <div class="footer__col">
-          <h6 class="footer__heading">Pagina's</h5>
+          <h6 class="footer__heading" data-translate="footer-pages">Pagina's</h5>
           <div class="footer__links">
-            <a href="index.html">Home</a>
-            <a href="aanbod.html">Aanbod</a>
-            <a href="verhuren.html">Verhuren</a>
-            <a href="verkopen.html">Verkopen</a>
-            <a href="taxaties.html">Taxaties</a>
-            <a href="over-ons.html">Over Ons</a>
+            <a href="index.html" data-translate="home">Home</a>
+            <a href="aanbod.html" data-translate="aanbod">Aanbod</a>
+            <a href="verhuren.html" data-translate="verhuren">Verhuren</a>
+            <a href="verkopen.html" data-translate="verkopen">Verkopen</a>
+            <a href="taxaties.html" data-translate="taxaties">Taxaties</a>
+            <a href="over-ons.html" data-translate="over-ons">Over Ons</a>
           </div>
         </div>
         <!-- Column 3: Informatie -->
         <div class="footer__col">
-          <h6 class="footer__heading">Informatie</h5>
+          <h6 class="footer__heading" data-translate="footer-info">Informatie</h5>
           <div class="footer__links">
-            <a href="contact.html">Contact</a>
-            <a href="inschrijven.html">Inschrijven</a>
-            <a href="privacybeleid.html">Privacybeleid</a>
-            <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer">Regel Energie Direct</a>
+            <a href="contact.html" data-translate="contact">Contact</a>
+            <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
+            <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
+            <a href="https://www.easynuts.nl" target="_blank" rel="noopener noreferrer" data-translate="energy-link">Regel Energie Direct</a>
           </div>
         </div>
         <!-- Column 4: Contact -->
         <div class="footer__col">
-          <h6 class="footer__heading">Contact</h5>
+          <h6 class="footer__heading" data-translate="footer-contact">Contact</h5>
           <ul class="footer__contact">
             <li>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -435,15 +437,15 @@
             </li>
             <li>KvK: 96950838</li>
             <li>BTW: NL002076852B14</li>
-            <li>Ma: 12:00 - 17:00</li>
-            <li>Di - Vr: 10:00 - 17:00</li>
-            <li>Za - Zo: Gesloten</li>
+            <li data-translate="footer-hours-mon">Ma: 12:00 - 17:00</li>
+            <li data-translate="footer-hours-week">Di - Vr: 10:00 - 17:00</li>
+            <li data-translate="footer-hours-weekend">Za - Zo: Gesloten</li>
           </ul>
         </div>
       </div>
       <div class="footer__bottom">
-        <p>&copy; 2026 Casa Haarlem Makelaardij Vastgoed. Alle rechten voorbehouden.</p>
-        <a href="privacybeleid.html">Privacybeleid</a>
+        <p data-translate="footer-copyright-home">&copy; 2026 Casa Haarlem Makelaardij Vastgoed. Alle rechten voorbehouden.</p>
+        <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
       </div>
     </div>
   </footer>
@@ -460,10 +462,10 @@
        ============================================= -->
   <div class="cookie-banner">
     <div class="container">
-      <p>Wij gebruiken cookies om uw ervaring op onze website te verbeteren. Door verder te gaan, gaat u akkoord met ons <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a>.</p>
+      <p data-translate-html="cookie-text-full">Wij gebruiken cookies om uw ervaring op onze website te verbeteren. Door verder te gaan, gaat u akkoord met ons <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a>.</p>
       <div class="cookie-banner__buttons">
-        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept">Accepteren</button>
-        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline">Weigeren</button>
+        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept" data-translate="cookie-accept">Accepteren</button>
+        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline" data-translate="cookie-decline">Weigeren</button>
       </div>
     </div>
   </div>

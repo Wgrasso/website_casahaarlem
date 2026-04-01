@@ -13,7 +13,7 @@
 <body>
 
   <!-- Skip to main -->
-  <a href="#main" class="skip-link">Ga naar inhoud</a>
+  <a href="#main" class="skip-link" data-translate="skip-link">Ga naar inhoud</a>
 
   <!-- Top Bar -->
   <div class="top-bar">
@@ -29,8 +29,8 @@
         </a>
       </div>
       <div class="top-bar__right">
-        <a href="https://www.easynuts.nl" target="_blank" class="top-bar__energy">Regel energie direct</a>
-        <a href="inschrijven.html">Inschrijven</a>
+        <a href="https://www.easynuts.nl" target="_blank" class="top-bar__energy" data-translate="energy-link">Regel energie direct</a>
+        <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
         <div class="lang-switcher">
           <button class="lang-switcher__btn active" data-lang="nl">NL</button>
           <button class="lang-switcher__btn" data-lang="en">EN</button>
@@ -100,9 +100,9 @@
     </div>
     <div class="hero__overlay"></div>
     <div class="hero__content">
-      <span class="hero__label">Inschrijven</span>
-      <h1 class="hero__title">Schrijf U In</h1>
-      <p class="hero__subtitle">Registreer u zodat wij de woning kunnen vinden die het beste bij uw wensen past.</p>
+      <span class="hero__label" data-translate="inschrijven-hero-label">Inschrijven</span>
+      <h1 class="hero__title" data-translate="inschrijven-hero-title">Schrijf U In</h1>
+      <p class="hero__subtitle" data-translate="inschrijven-hero-subtitle">Registreer u zodat wij de woning kunnen vinden die het beste bij uw wensen past.</p>
     </div>
   </section>
 
@@ -111,137 +111,137 @@
     <section class="section section--large">
       <div class="container container--narrow">
 
-        <p class="lead-text text-center mb-lg">Vul dit formulier zorgvuldig en volledig in. Wij nemen zo spoedig mogelijk contact met u op.</p>
+        <p class="lead-text text-center mb-lg" data-translate="inschrijven-intro">Vul dit formulier zorgvuldig en volledig in. Wij nemen zo spoedig mogelijk contact met u op.</p>
 
         <form id="register-form" action="#" method="POST" enctype="multipart/form-data">
 
           <!-- Persoonlijke Gegevens -->
-          <h3 class="mb-md">Persoonlijke Gegevens</h3>
+          <h3 class="mb-md" data-translate="inschrijven-personal">Persoonlijke Gegevens</h3>
           <div class="divider mb-md"></div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="voornaam" class="form-label">Voornaam</label>
-              <input type="text" id="voornaam" name="voornaam" class="form-input" placeholder="Uw voornaam" required>
+              <label for="voornaam" class="form-label" data-translate="inschrijven-firstname">Voornaam</label>
+              <input type="text" id="voornaam" name="voornaam" class="form-input" placeholder="Uw voornaam" data-translate-placeholder="inschrijven-firstname-placeholder" required>
             </div>
             <div class="form-group">
-              <label for="achternaam" class="form-label">Achternaam</label>
-              <input type="text" id="achternaam" name="achternaam" class="form-input" placeholder="Uw achternaam" required>
+              <label for="achternaam" class="form-label" data-translate="inschrijven-lastname">Achternaam</label>
+              <input type="text" id="achternaam" name="achternaam" class="form-input" placeholder="Uw achternaam" data-translate-placeholder="inschrijven-lastname-placeholder" required>
             </div>
           </div>
 
           <div class="form-group">
-            <label for="adres" class="form-label">Huidige adres</label>
-            <input type="text" id="adres" name="adres" class="form-input" placeholder="Straat, huisnummer, postcode, plaats" required>
+            <label for="adres" class="form-label" data-translate="inschrijven-address">Huidige adres</label>
+            <input type="text" id="adres" name="adres" class="form-input" placeholder="Straat, huisnummer, postcode, plaats" data-translate-placeholder="inschrijven-address-placeholder" required>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="geboortedatum" class="form-label">Geboortedatum</label>
+              <label for="geboortedatum" class="form-label" data-translate="inschrijven-dob">Geboortedatum</label>
               <input type="date" id="geboortedatum" name="geboortedatum" class="form-input" required>
             </div>
             <div class="form-group">
-              <label for="beroep" class="form-label">Beroep</label>
-              <input type="text" id="beroep" name="beroep" class="form-input" placeholder="Uw beroep" required>
+              <label for="beroep" class="form-label" data-translate="inschrijven-profession">Beroep</label>
+              <input type="text" id="beroep" name="beroep" class="form-input" placeholder="Uw beroep" data-translate-placeholder="inschrijven-profession-placeholder" required>
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="inkomen" class="form-label">Bruto inkomen p.m.</label>
+              <label for="inkomen" class="form-label" data-translate="inschrijven-income">Bruto inkomen p.m.</label>
               <input type="text" id="inkomen" name="inkomen" class="form-input" placeholder="&euro;" required>
             </div>
             <div class="form-group">
-              <label for="personen" class="form-label">Aantal personen</label>
-              <input type="text" id="personen" name="personen" class="form-input" placeholder="Totaal aantal personen" required>
+              <label for="personen" class="form-label" data-translate="inschrijven-persons">Aantal personen</label>
+              <input type="text" id="personen" name="personen" class="form-input" placeholder="Totaal aantal personen" data-translate-placeholder="inschrijven-persons-placeholder" required>
             </div>
           </div>
 
           <div class="form-row mb-lg">
             <div class="form-group">
-              <label for="kinderen" class="form-label">Aantal kinderen</label>
-              <input type="text" id="kinderen" name="kinderen" class="form-input" placeholder="Aantal kinderen" required>
+              <label for="kinderen" class="form-label" data-translate="inschrijven-children">Aantal kinderen</label>
+              <input type="text" id="kinderen" name="kinderen" class="form-input" placeholder="Aantal kinderen" data-translate-placeholder="inschrijven-children-placeholder" required>
             </div>
             <div class="form-group">
-              <label for="per-wanneer" class="form-label">Per wanneer</label>
+              <label for="per-wanneer" class="form-label" data-translate="inschrijven-when">Per wanneer</label>
               <input type="date" id="per-wanneer" name="per-wanneer" class="form-input" required>
             </div>
           </div>
 
           <!-- Woningvoorkeur -->
-          <h3 class="mb-md">Woningvoorkeur</h3>
+          <h3 class="mb-md" data-translate="inschrijven-housing">Woningvoorkeur</h3>
           <div class="divider mb-md"></div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="woningtype" class="form-label">Soort woning</label>
+              <label for="woningtype" class="form-label" data-translate="inschrijven-type">Soort woning</label>
               <select id="woningtype" name="woningtype" class="form-select" required>
-                <option value="" disabled selected>Selecteer type</option>
-                <option value="eengezinswoning">Eengezinswoning</option>
-                <option value="appartement">Appartement</option>
-                <option value="studio">Studio</option>
-                <option value="kamer">Kamer</option>
+                <option value="" disabled selected data-translate="inschrijven-type-select">Selecteer type</option>
+                <option value="eengezinswoning" data-translate="inschrijven-type-house">Eengezinswoning</option>
+                <option value="appartement" data-translate="inschrijven-type-apartment">Appartement</option>
+                <option value="studio" data-translate="inschrijven-type-studio">Studio</option>
+                <option value="kamer" data-translate="inschrijven-type-room">Kamer</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="budget" class="form-label">Maximale uitgave</label>
+              <label for="budget" class="form-label" data-translate="inschrijven-budget">Maximale uitgave</label>
               <input type="text" id="budget" name="budget" class="form-input" placeholder="&euro; per maand" required>
             </div>
           </div>
 
           <div class="form-row mb-lg">
             <div class="form-group">
-              <label for="huisdieren" class="form-label">Huisdieren</label>
+              <label for="huisdieren" class="form-label" data-translate="inschrijven-pets">Huisdieren</label>
               <select id="huisdieren" name="huisdieren" class="form-select" required>
-                <option value="" disabled selected>Selecteer</option>
-                <option value="nee">Nee</option>
-                <option value="ja">Ja</option>
+                <option value="" disabled selected data-translate="inschrijven-select">Selecteer</option>
+                <option value="nee" data-translate="inschrijven-no">Nee</option>
+                <option value="ja" data-translate="inschrijven-yes">Ja</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="roken" class="form-label">Roken</label>
+              <label for="roken" class="form-label" data-translate="inschrijven-smoking">Roken</label>
               <select id="roken" name="roken" class="form-select" required>
-                <option value="" disabled selected>Selecteer</option>
-                <option value="nee">Nee</option>
-                <option value="ja">Ja</option>
+                <option value="" disabled selected data-translate="inschrijven-select">Selecteer</option>
+                <option value="nee" data-translate="inschrijven-no">Nee</option>
+                <option value="ja" data-translate="inschrijven-yes">Ja</option>
               </select>
             </div>
           </div>
 
           <!-- Contactgegevens -->
-          <h3 class="mb-md">Contactgegevens</h3>
+          <h3 class="mb-md" data-translate="inschrijven-contactinfo">Contactgegevens</h3>
           <div class="divider mb-md"></div>
 
           <div class="form-row mb-lg">
             <div class="form-group">
-              <label for="telefoon" class="form-label">Telefoon</label>
+              <label for="telefoon" class="form-label" data-translate="inschrijven-phone">Telefoon</label>
               <input type="tel" id="telefoon" name="telefoon" class="form-input" placeholder="Uw telefoonnummer">
             </div>
             <div class="form-group">
-              <label for="reg-email" class="form-label">E-mail</label>
+              <label for="reg-email" class="form-label" data-translate="inschrijven-email">E-mail</label>
               <input type="email" id="reg-email" name="email" class="form-input" placeholder="uw@email.nl" required>
             </div>
           </div>
 
           <!-- Aanvullende Informatie -->
-          <h3 class="mb-md">Aanvullende Informatie</h3>
+          <h3 class="mb-md" data-translate="inschrijven-extra">Aanvullende Informatie</h3>
           <div class="divider mb-md"></div>
 
           <div class="form-group">
-            <label for="opmerkingen" class="form-label">Opmerkingen / wensen</label>
-            <textarea id="opmerkingen" name="opmerkingen" class="form-textarea" placeholder="Eventuele opmerkingen of specifieke wensen..."></textarea>
+            <label for="opmerkingen" class="form-label" data-translate="inschrijven-remarks">Opmerkingen / wensen</label>
+            <textarea id="opmerkingen" name="opmerkingen" class="form-textarea" placeholder="Eventuele opmerkingen of specifieke wensen..." data-translate-placeholder="inschrijven-remarks-placeholder"></textarea>
           </div>
 
           <div class="form-row mb-lg">
             <div class="form-group">
-              <label for="id-document" class="form-label">Identiteitsbewijs</label>
+              <label for="id-document" class="form-label" data-translate="inschrijven-id">Identiteitsbewijs</label>
               <label class="form-file">
                 <input type="file" id="id-document" name="id-document" accept=".pdf,.jpg,.jpeg,.png">
                 <span class="form-file__label"><strong>Klik om te uploaden</strong> of sleep bestand hierheen<br>PDF, JPG of PNG</span>
               </label>
             </div>
             <div class="form-group">
-              <label for="loonstrook" class="form-label">Loonstrook / werkgeversverklaring</label>
+              <label for="loonstrook" class="form-label" data-translate="inschrijven-payslip">Loonstrook / werkgeversverklaring</label>
               <label class="form-file">
                 <input type="file" id="loonstrook" name="loonstrook" accept=".pdf,.jpg,.jpeg,.png">
                 <span class="form-file__label"><strong>Klik om te uploaden</strong> of sleep bestand hierheen<br>PDF, JPG of PNG</span>
@@ -253,12 +253,12 @@
           <div class="form-group">
             <label class="form-checkbox">
               <input type="checkbox" name="privacy" required>
-              <span>Ik ga akkoord met het <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a> en geef toestemming voor het verwerken van mijn gegevens.</span>
+              <span data-translate-html="contact-privacy">Ik ga akkoord met het <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">privacybeleid</a> en geef toestemming voor het verwerken van mijn gegevens.</span>
             </label>
           </div>
 
           <div class="text-center mt-lg">
-            <button type="submit" class="btn btn--primary btn--lg">Inschrijving Versturen</button>
+            <button type="submit" class="btn btn--primary btn--lg" data-translate="inschrijven-submit">Inschrijving Versturen</button>
           </div>
 
         </form>
@@ -269,12 +269,12 @@
     <section class="section section--navy">
       <div class="container">
         <div class="newsletter">
-          <span class="label-text" style="color: var(--color-gold-light); display: block; margin-bottom: var(--spacing-sm);">Interesse?</span>
-          <h2 style="color: var(--color-white);">Blijf Op De Hoogte</h2>
-          <p>Schrijf je in en ontvang als eerste updates over nieuwe woningen in ons aanbod.</p>
+          <span class="label-text" style="color: var(--color-gold-light); display: block; margin-bottom: var(--spacing-sm);" data-translate="newsletter-label">Interesse?</span>
+          <h2 style="color: var(--color-white);" data-translate="newsletter-title">Blijf Op De Hoogte</h2>
+          <p data-translate="inschrijven-newsletter-text">Schrijf je in en ontvang als eerste updates over nieuwe woningen in ons aanbod.</p>
           <form class="newsletter__form" action="#" method="POST">
             <input type="email" placeholder="Uw e-mailadres" required>
-            <button type="submit">Verstuur</button>
+            <button type="submit" data-translate="newsletter-btn">Verstuur</button>
           </form>
         </div>
       </div>
@@ -292,7 +292,7 @@
               <img src="images/logo.webp" alt="Casa Haarlem" style="filter: brightness(0) invert(1);">
             </a>
           </div>
-          <p>Casa Haarlem Makelaardij is uw professionele partner in vastgoed sinds 2002.</p>
+          <p data-translate="footer-about">Casa Haarlem Makelaardij is uw professionele partner in vastgoed sinds 2002.</p>
           <div class="footer__social">
             <a href="https://www.facebook.com/profile.php?id=100063591819240" target="_blank" rel="noopener" aria-label="Facebook">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
@@ -305,31 +305,31 @@
 
         <!-- Column 2: Pages -->
         <div>
-          <h6>Pagina's</h6>
+          <h6 data-translate="footer-pages">Pagina's</h6>
           <div class="footer__links">
-            <a href="index.html">Home</a>
-            <a href="aanbod.html">Aanbod</a>
-            <a href="verhuren.html">Verhuren</a>
-            <a href="verkopen.html">Verkopen</a>
-            <a href="taxaties.html">Taxaties</a>
-            <a href="over-ons.html">Over Ons</a>
+            <a href="index.html" data-translate="home">Home</a>
+            <a href="aanbod.html" data-translate="aanbod">Aanbod</a>
+            <a href="verhuren.html" data-translate="verhuren">Verhuren</a>
+            <a href="verkopen.html" data-translate="verkopen">Verkopen</a>
+            <a href="taxaties.html" data-translate="taxaties">Taxaties</a>
+            <a href="over-ons.html" data-translate="over-ons">Over Ons</a>
           </div>
         </div>
 
         <!-- Column 3: Information -->
         <div>
-          <h6>Informatie</h6>
+          <h6 data-translate="footer-info">Informatie</h6>
           <div class="footer__links">
             <a href="contact.html">Contact</a>
-            <a href="inschrijven.html">Inschrijven</a>
-            <a href="privacybeleid.html">Privacybeleid</a>
-            <a href="https://www.easynuts.nl" target="_blank" rel="noopener">Regel Energie Direct</a>
+            <a href="inschrijven.html" data-translate="inschrijven">Inschrijven</a>
+            <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
+            <a href="https://www.easynuts.nl" target="_blank" rel="noopener" data-translate="energy-link">Regel Energie Direct</a>
           </div>
         </div>
 
         <!-- Column 4: Contact -->
         <div>
-          <h6>Contact</h6>
+          <h6 data-translate="footer-contact">Contact</h6>
           <div class="footer__contact-info">
             <p>Schoterweg 9, 2021 HZ Haarlem</p>
             <p><a href="tel:0235331724">023-5331724</a></p>
@@ -344,7 +344,7 @@
       <div class="footer__bottom">
         <p>&copy; 2026 Casa Haarlem Makelaardij. Alle rechten voorbehouden.</p>
         <div class="footer__bottom-links">
-          <a href="privacybeleid.html">Privacybeleid</a>
+          <a href="privacybeleid.html" data-translate="privacy">Privacybeleid</a>
         </div>
       </div>
     </div>
@@ -360,8 +360,8 @@
     <div class="container">
       <p>Wij gebruiken cookies om uw ervaring op onze website te verbeteren. Door verder te gaan, gaat u akkoord met ons <a href="privacybeleid.html" style="color: var(--color-navy); text-decoration: underline;">cookiebeleid</a>.</p>
       <div class="cookie-banner__buttons">
-        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline">Weigeren</button>
-        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept">Accepteren</button>
+        <button class="btn btn--sm btn--outline cookie-decline" id="cookie-decline" data-translate="cookie-decline">Weigeren</button>
+        <button class="btn btn--sm btn--primary cookie-accept" id="cookie-accept" data-translate="cookie-accept">Accepteren</button>
       </div>
     </div>
   </div>
